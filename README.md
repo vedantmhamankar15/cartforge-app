@@ -1,4 +1,4 @@
-# CARTFORGE
+# Cartforge
 
 A modern, industry-style e-commerce storefront UI — **frontend only**, no backend or database. Built with React + Vite.
 
